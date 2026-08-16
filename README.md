@@ -56,7 +56,7 @@ Makes education, employment, and information equally accessible to the deaf comm
 
 ## Credits
 
-💡 [HB Singh Chaudhary (M4YH3M)](https://github.com/M4YH3M-DEV/)
+💡 [By Augustus (HB Singh)](https://github.com/BYAUGUSTUS/)
 👨‍💻 [BIGBEASTISHANK (Pranjal)](https://bigbeastishank.com/)
 
 ---

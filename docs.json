@@ -1,0 +1,10 @@
+{
+  "name": "SignifyAI Documentation",
+  "description": "Advanced neural recognition and AI processing framework.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "path": "/"
+    }
+  ]
+}
